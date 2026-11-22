@@ -1,0 +1,1 @@
+MacTerm+ · Built by Bairagi · Free for personal and non-commercial use · [License](https://github.com/engsawankumar/MacTermPlus/blob/main/LICENSE) · [Report a concern](https://github.com/engsawankumar/MacTermPlus/issues/new/choose)
