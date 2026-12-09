@@ -42,4 +42,4 @@
 - 🐞 Bugs and ideas: [open an issue](https://github.com/engsawankumar/MacTermPlus/issues/new/choose)
 - 📩 Copyright concerns, complaints or commercial use: use the matching form on the [issues page](https://github.com/engsawankumar/MacTermPlus/issues/new/choose)
 
-_This wiki describes MacTerm+ 1.4.0._
+_This wiki describes MacTerm+ 1.5.0._
